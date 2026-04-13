@@ -29,6 +29,7 @@ Frontend del sistema de comercio electrónico. Aplicación SPA (Single Page Appl
 | [Lucide React](https://lucide.dev/) | Iconos |
 | [React Hot Toast](https://react-hot-toast.com/) | Notificaciones tipo toast |
 | [date-fns](https://date-fns.org/) | Formateo de fechas |
+| [Visual Studio Code](https://code.visualstudio.com/) | Editor de código recomendado |
 
 ---
 
